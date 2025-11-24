@@ -14,7 +14,7 @@ This guide gives you both the benefits and the pitfalls, so you can approach age
 # If You Want To Buy Old And Fresh Accounts 
 
 [<img width="341" height="148" alt="Buy Gmail Accounts" src="https://github.com/user-attachments/assets/6fe8b500-a12e-4ba4-996e-51259718c5a4" />
-](https://www.fiverr.com/s/R7Pd3xV)
+](www.fiverr.com/muhammad_moeen3/)
 
 ## What are aged Gmail accounts?
 Aged Gmail accounts are older email addresses with established activity and trust signals. Compared to fresh accounts, they face fewer restrictions and deliver better reliability.
